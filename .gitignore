@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+results/raw_responses/
+results/figures/
+results/scores_*.csv
+results/stats.json

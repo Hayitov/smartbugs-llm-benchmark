@@ -1,0 +1,682 @@
+{
+  "n_contracts": 56,
+  "categories": [
+    "reentrancy",
+    "access_control",
+    "arithmetic",
+    "unchecked_low_level_calls",
+    "denial_of_service",
+    "bad_randomness",
+    "front_running",
+    "time_manipulation",
+    "short_addresses"
+  ],
+  "random_seed": 42,
+  "contracts": [
+    {
+      "id": "etherbank",
+      "name": "etherbank.sol",
+      "category": "reentrancy",
+      "vulnerable_lines": [
+        21
+      ],
+      "source_path": "dataset/reentrancy/etherbank.sol",
+      "pragma": "0.4.0",
+      "local_path": "data/contracts/reentrancy__etherbank.sol"
+    },
+    {
+      "id": "0x4e73b32ed6c35f570686b89848e5f39f20ecc106",
+      "name": "0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+      "category": "reentrancy",
+      "vulnerable_lines": [
+        54
+      ],
+      "source_path": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+      "pragma": "0.4.19",
+      "local_path": "data/contracts/reentrancy__0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol"
+    },
+    {
+      "id": "0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f",
+      "name": "0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+      "category": "reentrancy",
+      "vulnerable_lines": [
+        54
+      ],
+      "source_path": "dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+      "pragma": "0.4.19",
+      "local_path": "data/contracts/reentrancy__0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol"
+    },
+    {
+      "id": "reentrance",
+      "name": "reentrance.sol",
+      "category": "reentrancy",
+      "vulnerable_lines": [
+        24
+      ],
+      "source_path": "dataset/reentrancy/reentrance.sol",
+      "pragma": "0.4.18",
+      "local_path": "data/contracts/reentrancy__reentrance.sol"
+    },
+    {
+      "id": "0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3",
+      "name": "0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+      "category": "reentrancy",
+      "vulnerable_lines": [
+        29
+      ],
+      "source_path": "dataset/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+      "pragma": "0.4.25",
+      "local_path": "data/contracts/reentrancy__0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol"
+    },
+    {
+      "id": "0x7a8721a9d64c74da899424c1b52acbf58ddc9782",
+      "name": "0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol",
+      "category": "reentrancy",
+      "vulnerable_lines": [
+        52
+      ],
+      "source_path": "dataset/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol",
+      "pragma": "0.4.19",
+      "local_path": "data/contracts/reentrancy__0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol"
+    },
+    {
+      "id": "reentrancy_cross_function",
+      "name": "reentrancy_cross_function.sol",
+      "category": "reentrancy",
+      "vulnerable_lines": [
+        24
+      ],
+      "source_path": "dataset/reentrancy/reentrancy_cross_function.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/reentrancy__reentrancy_cross_function.sol"
+    },
+    {
+      "id": "0x561eac93c92360949ab1f1403323e6db345cbf31",
+      "name": "0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+      "category": "reentrancy",
+      "vulnerable_lines": [
+        54
+      ],
+      "source_path": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+      "pragma": "0.4.19",
+      "local_path": "data/contracts/reentrancy__0x561eac93c92360949ab1f1403323e6db345cbf31.sol"
+    },
+    {
+      "id": "incorrect_constructor_name2",
+      "name": "incorrect_constructor_name2.sol",
+      "category": "access_control",
+      "vulnerable_lines": [
+        18
+      ],
+      "source_path": "dataset/access_control/incorrect_constructor_name2.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/access_control__incorrect_constructor_name2.sol"
+    },
+    {
+      "id": "incorrect_constructor_name1",
+      "name": "incorrect_constructor_name1.sol",
+      "category": "access_control",
+      "vulnerable_lines": [
+        20
+      ],
+      "source_path": "dataset/access_control/incorrect_constructor_name1.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/access_control__incorrect_constructor_name1.sol"
+    },
+    {
+      "id": "simple_suicide",
+      "name": "simple_suicide.sol",
+      "category": "access_control",
+      "vulnerable_lines": [
+        12,
+        13
+      ],
+      "source_path": "dataset/access_control/simple_suicide.sol",
+      "pragma": "0.4.0",
+      "local_path": "data/contracts/access_control__simple_suicide.sol"
+    },
+    {
+      "id": "FibonacciBalance",
+      "name": "FibonacciBalance.sol",
+      "category": "access_control",
+      "vulnerable_lines": [
+        31,
+        38
+      ],
+      "source_path": "dataset/access_control/FibonacciBalance.sol",
+      "pragma": "0.4.22",
+      "local_path": "data/contracts/access_control__FibonacciBalance.sol"
+    },
+    {
+      "id": "unprotected0",
+      "name": "unprotected0.sol",
+      "category": "access_control",
+      "vulnerable_lines": [
+        25
+      ],
+      "source_path": "dataset/access_control/unprotected0.sol",
+      "pragma": "0.4.15",
+      "local_path": "data/contracts/access_control__unprotected0.sol"
+    },
+    {
+      "id": "arbitrary_location_write_simple",
+      "name": "arbitrary_location_write_simple.sol",
+      "category": "access_control",
+      "vulnerable_lines": [
+        27
+      ],
+      "source_path": "dataset/access_control/arbitrary_location_write_simple.sol",
+      "pragma": "0.4.25",
+      "local_path": "data/contracts/access_control__arbitrary_location_write_simple.sol"
+    },
+    {
+      "id": "wallet_04_confused_sign",
+      "name": "wallet_04_confused_sign.sol",
+      "category": "access_control",
+      "vulnerable_lines": [
+        30
+      ],
+      "source_path": "dataset/access_control/wallet_04_confused_sign.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/access_control__wallet_04_confused_sign.sol"
+    },
+    {
+      "id": "proxy",
+      "name": "proxy.sol",
+      "category": "access_control",
+      "vulnerable_lines": [
+        19
+      ],
+      "source_path": "dataset/access_control/proxy.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/access_control__proxy.sol"
+    },
+    {
+      "id": "integer_overflow_multitx_multifunc_feasible",
+      "name": "integer_overflow_multitx_multifunc_feasible.sol",
+      "category": "arithmetic",
+      "vulnerable_lines": [
+        25
+      ],
+      "source_path": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+      "pragma": "0.4.23",
+      "local_path": "data/contracts/arithmetic__integer_overflow_multitx_multifunc_feasible.sol"
+    },
+    {
+      "id": "integer_overflow_multitx_onefunc_feasible",
+      "name": "integer_overflow_multitx_onefunc_feasible.sol",
+      "category": "arithmetic",
+      "vulnerable_lines": [
+        22
+      ],
+      "source_path": "dataset/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+      "pragma": "0.4.23",
+      "local_path": "data/contracts/arithmetic__integer_overflow_multitx_onefunc_feasible.sol"
+    },
+    {
+      "id": "BECToken",
+      "name": "BECToken.sol",
+      "category": "arithmetic",
+      "vulnerable_lines": [
+        264
+      ],
+      "source_path": "dataset/arithmetic/BECToken.sol",
+      "pragma": "0.4.16",
+      "local_path": "data/contracts/arithmetic__BECToken.sol"
+    },
+    {
+      "id": "tokensalechallenge",
+      "name": "tokensalechallenge.sol",
+      "category": "arithmetic",
+      "vulnerable_lines": [
+        23,
+        25,
+        33
+      ],
+      "source_path": "dataset/arithmetic/tokensalechallenge.sol",
+      "pragma": "0.4.21",
+      "local_path": "data/contracts/arithmetic__tokensalechallenge.sol"
+    },
+    {
+      "id": "integer_overflow_add",
+      "name": "integer_overflow_add.sol",
+      "category": "arithmetic",
+      "vulnerable_lines": [
+        17
+      ],
+      "source_path": "dataset/arithmetic/integer_overflow_add.sol",
+      "pragma": "0.4.19",
+      "local_path": "data/contracts/arithmetic__integer_overflow_add.sol"
+    },
+    {
+      "id": "overflow_single_tx",
+      "name": "overflow_single_tx.sol",
+      "category": "arithmetic",
+      "vulnerable_lines": [
+        18,
+        24,
+        30,
+        36,
+        42,
+        48
+      ],
+      "source_path": "dataset/arithmetic/overflow_single_tx.sol",
+      "pragma": "0.4.23",
+      "local_path": "data/contracts/arithmetic__overflow_single_tx.sol"
+    },
+    {
+      "id": "integer_overflow_minimal",
+      "name": "integer_overflow_minimal.sol",
+      "category": "arithmetic",
+      "vulnerable_lines": [
+        17
+      ],
+      "source_path": "dataset/arithmetic/integer_overflow_minimal.sol",
+      "pragma": "0.4.19",
+      "local_path": "data/contracts/arithmetic__integer_overflow_minimal.sol"
+    },
+    {
+      "id": "overflow_simple_add",
+      "name": "overflow_simple_add.sol",
+      "category": "arithmetic",
+      "vulnerable_lines": [
+        14
+      ],
+      "source_path": "dataset/arithmetic/overflow_simple_add.sol",
+      "pragma": "0.4.25",
+      "local_path": "data/contracts/arithmetic__overflow_simple_add.sol"
+    },
+    {
+      "id": "0xa46edd6a9a93feec36576ee5048146870ea2c3ae",
+      "name": "0xa46edd6a9a93feec36576ee5048146870ea2c3ae.sol",
+      "category": "unchecked_low_level_calls",
+      "vulnerable_lines": [
+        16
+      ],
+      "source_path": "dataset/unchecked_low_level_calls/0xa46edd6a9a93feec36576ee5048146870ea2c3ae.sol",
+      "pragma": "0.4.18",
+      "local_path": "data/contracts/unchecked_low_level_calls__0xa46edd6a9a93feec36576ee5048146870ea2c3ae.sol"
+    },
+    {
+      "id": "0xd5967fed03e85d1cce44cab284695b41bc675b5c",
+      "name": "0xd5967fed03e85d1cce44cab284695b41bc675b5c.sol",
+      "category": "unchecked_low_level_calls",
+      "vulnerable_lines": [
+        16
+      ],
+      "source_path": "dataset/unchecked_low_level_calls/0xd5967fed03e85d1cce44cab284695b41bc675b5c.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/unchecked_low_level_calls__0xd5967fed03e85d1cce44cab284695b41bc675b5c.sol"
+    },
+    {
+      "id": "0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4",
+      "name": "0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4.sol",
+      "category": "unchecked_low_level_calls",
+      "vulnerable_lines": [
+        29
+      ],
+      "source_path": "dataset/unchecked_low_level_calls/0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4.sol",
+      "pragma": "0.4.19",
+      "local_path": "data/contracts/unchecked_low_level_calls__0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4.sol"
+    },
+    {
+      "id": "0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+      "name": "0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+      "category": "unchecked_low_level_calls",
+      "vulnerable_lines": [
+        201,
+        213
+      ],
+      "source_path": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/unchecked_low_level_calls__0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol"
+    },
+    {
+      "id": "0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152",
+      "name": "0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol",
+      "category": "unchecked_low_level_calls",
+      "vulnerable_lines": [
+        17
+      ],
+      "source_path": "dataset/unchecked_low_level_calls/0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/unchecked_low_level_calls__0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol"
+    },
+    {
+      "id": "0xf2570186500a46986f3139f65afedc2afe4f445d",
+      "name": "0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+      "category": "unchecked_low_level_calls",
+      "vulnerable_lines": [
+        18
+      ],
+      "source_path": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+      "pragma": "0.4.16",
+      "local_path": "data/contracts/unchecked_low_level_calls__0xf2570186500a46986f3139f65afedc2afe4f445d.sol"
+    },
+    {
+      "id": "0xa1fceeff3acc57d257b917e30c4df661401d6431",
+      "name": "0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+      "category": "unchecked_low_level_calls",
+      "vulnerable_lines": [
+        31
+      ],
+      "source_path": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+      "pragma": "0.4.18",
+      "local_path": "data/contracts/unchecked_low_level_calls__0xa1fceeff3acc57d257b917e30c4df661401d6431.sol"
+    },
+    {
+      "id": "0x806a6bd219f162442d992bdc4ee6eba1f2c5a707",
+      "name": "0x806a6bd219f162442d992bdc4ee6eba1f2c5a707.sol",
+      "category": "unchecked_low_level_calls",
+      "vulnerable_lines": [
+        44
+      ],
+      "source_path": "dataset/unchecked_low_level_calls/0x806a6bd219f162442d992bdc4ee6eba1f2c5a707.sol",
+      "pragma": "0.4.19",
+      "local_path": "data/contracts/unchecked_low_level_calls__0x806a6bd219f162442d992bdc4ee6eba1f2c5a707.sol"
+    },
+    {
+      "id": "auction",
+      "name": "auction.sol",
+      "category": "denial_of_service",
+      "vulnerable_lines": [
+        23
+      ],
+      "source_path": "dataset/denial_of_service/auction.sol",
+      "pragma": "0.4.15",
+      "local_path": "data/contracts/denial_of_service__auction.sol"
+    },
+    {
+      "id": "dos_address",
+      "name": "dos_address.sol",
+      "category": "denial_of_service",
+      "vulnerable_lines": [
+        16,
+        17,
+        18
+      ],
+      "source_path": "dataset/denial_of_service/dos_address.sol",
+      "pragma": "0.4.25",
+      "local_path": "data/contracts/denial_of_service__dos_address.sol"
+    },
+    {
+      "id": "dos_number",
+      "name": "dos_number.sol",
+      "category": "denial_of_service",
+      "vulnerable_lines": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "source_path": "dataset/denial_of_service/dos_number.sol",
+      "pragma": "0.4.25",
+      "local_path": "data/contracts/denial_of_service__dos_number.sol"
+    },
+    {
+      "id": "dos_simple",
+      "name": "dos_simple.sol",
+      "category": "denial_of_service",
+      "vulnerable_lines": [
+        17,
+        18
+      ],
+      "source_path": "dataset/denial_of_service/dos_simple.sol",
+      "pragma": "0.4.25",
+      "local_path": "data/contracts/denial_of_service__dos_simple.sol"
+    },
+    {
+      "id": "list_dos",
+      "name": "list_dos.sol",
+      "category": "denial_of_service",
+      "vulnerable_lines": [
+        46,
+        48
+      ],
+      "source_path": "dataset/denial_of_service/list_dos.sol",
+      "pragma": "0.4.0",
+      "local_path": "data/contracts/denial_of_service__list_dos.sol"
+    },
+    {
+      "id": "send_loop",
+      "name": "send_loop.sol",
+      "category": "denial_of_service",
+      "vulnerable_lines": [
+        24
+      ],
+      "source_path": "dataset/denial_of_service/send_loop.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/denial_of_service__send_loop.sol"
+    },
+    {
+      "id": "blackjack",
+      "name": "blackjack.sol",
+      "category": "bad_randomness",
+      "vulnerable_lines": [
+        17,
+        19,
+        21
+      ],
+      "source_path": "dataset/bad_randomness/blackjack.sol",
+      "pragma": "0.4.9",
+      "local_path": "data/contracts/bad_randomness__blackjack.sol"
+    },
+    {
+      "id": "etheraffle",
+      "name": "etheraffle.sol",
+      "category": "bad_randomness",
+      "vulnerable_lines": [
+        49,
+        99,
+        101,
+        103,
+        114,
+        158
+      ],
+      "source_path": "dataset/bad_randomness/etheraffle.sol",
+      "pragma": "0.4.16",
+      "local_path": "data/contracts/bad_randomness__etheraffle.sol"
+    },
+    {
+      "id": "guess_the_random_number",
+      "name": "guess_the_random_number.sol",
+      "category": "bad_randomness",
+      "vulnerable_lines": [
+        15
+      ],
+      "source_path": "dataset/bad_randomness/guess_the_random_number.sol",
+      "pragma": "0.4.21",
+      "local_path": "data/contracts/bad_randomness__guess_the_random_number.sol"
+    },
+    {
+      "id": "lottery",
+      "name": "lottery.sol",
+      "category": "bad_randomness",
+      "vulnerable_lines": [
+        38,
+        42
+      ],
+      "source_path": "dataset/bad_randomness/lottery.sol",
+      "pragma": "0.4.0",
+      "local_path": "data/contracts/bad_randomness__lottery.sol"
+    },
+    {
+      "id": "lucky_doubler",
+      "name": "lucky_doubler.sol",
+      "category": "bad_randomness",
+      "vulnerable_lines": [
+        127,
+        128,
+        129,
+        130,
+        132
+      ],
+      "source_path": "dataset/bad_randomness/lucky_doubler.sol",
+      "pragma": "0.4.0",
+      "local_path": "data/contracts/bad_randomness__lucky_doubler.sol"
+    },
+    {
+      "id": "old_blockhash",
+      "name": "old_blockhash.sol",
+      "category": "bad_randomness",
+      "vulnerable_lines": [
+        35
+      ],
+      "source_path": "dataset/bad_randomness/old_blockhash.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/bad_randomness__old_blockhash.sol"
+    },
+    {
+      "id": "random_number_generator",
+      "name": "random_number_generator.sol",
+      "category": "bad_randomness",
+      "vulnerable_lines": [
+        12,
+        18,
+        20,
+        22
+      ],
+      "source_path": "dataset/bad_randomness/random_number_generator.sol",
+      "pragma": "0.4.25",
+      "local_path": "data/contracts/bad_randomness__random_number_generator.sol"
+    },
+    {
+      "id": "smart_billions",
+      "name": "smart_billions.sol",
+      "category": "bad_randomness",
+      "vulnerable_lines": [
+        523,
+        560,
+        700,
+        702,
+        704,
+        706,
+        708,
+        710,
+        712,
+        714,
+        716,
+        718
+      ],
+      "source_path": "dataset/bad_randomness/smart_billions.sol",
+      "pragma": "0.4.13",
+      "local_path": "data/contracts/bad_randomness__smart_billions.sol"
+    },
+    {
+      "id": "ERC20",
+      "name": "ERC20.sol",
+      "category": "front_running",
+      "vulnerable_lines": [
+        110,
+        113
+      ],
+      "source_path": "dataset/front_running/ERC20.sol",
+      "pragma": "0.4.24",
+      "local_path": "data/contracts/front_running__ERC20.sol"
+    },
+    {
+      "id": "FindThisHash",
+      "name": "FindThisHash.sol",
+      "category": "front_running",
+      "vulnerable_lines": [
+        17
+      ],
+      "source_path": "dataset/front_running/FindThisHash.sol",
+      "pragma": "0.4.22",
+      "local_path": "data/contracts/front_running__FindThisHash.sol"
+    },
+    {
+      "id": "eth_tx_order_dependence_minimal",
+      "name": "eth_tx_order_dependence_minimal.sol",
+      "category": "front_running",
+      "vulnerable_lines": [
+        23,
+        31
+      ],
+      "source_path": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+      "pragma": "0.4.16",
+      "local_path": "data/contracts/front_running__eth_tx_order_dependence_minimal.sol"
+    },
+    {
+      "id": "odds_and_evens",
+      "name": "odds_and_evens.sol",
+      "category": "front_running",
+      "vulnerable_lines": [
+        25,
+        28
+      ],
+      "source_path": "dataset/front_running/odds_and_evens.sol",
+      "pragma": "0.4.2",
+      "local_path": "data/contracts/front_running__odds_and_evens.sol"
+    },
+    {
+      "id": "ether_lotto",
+      "name": "ether_lotto.sol",
+      "category": "time_manipulation",
+      "vulnerable_lines": [
+        43
+      ],
+      "source_path": "dataset/time_manipulation/ether_lotto.sol",
+      "pragma": "0.4.15",
+      "local_path": "data/contracts/time_manipulation__ether_lotto.sol"
+    },
+    {
+      "id": "governmental_survey",
+      "name": "governmental_survey.sol",
+      "category": "time_manipulation",
+      "vulnerable_lines": [
+        27
+      ],
+      "source_path": "dataset/time_manipulation/governmental_survey.sol",
+      "pragma": "0.4.0",
+      "local_path": "data/contracts/time_manipulation__governmental_survey.sol"
+    },
+    {
+      "id": "lottopollo",
+      "name": "lottopollo.sol",
+      "category": "time_manipulation",
+      "vulnerable_lines": [
+        13,
+        27
+      ],
+      "source_path": "dataset/time_manipulation/lottopollo.sol",
+      "pragma": "0.4.0",
+      "local_path": "data/contracts/time_manipulation__lottopollo.sol"
+    },
+    {
+      "id": "roulette",
+      "name": "roulette.sol",
+      "category": "time_manipulation",
+      "vulnerable_lines": [
+        18,
+        20
+      ],
+      "source_path": "dataset/time_manipulation/roulette.sol",
+      "pragma": "0.4.25",
+      "local_path": "data/contracts/time_manipulation__roulette.sol"
+    },
+    {
+      "id": "timed_crowdsale",
+      "name": "timed_crowdsale.sol",
+      "category": "time_manipulation",
+      "vulnerable_lines": [
+        13
+      ],
+      "source_path": "dataset/time_manipulation/timed_crowdsale.sol",
+      "pragma": "0.4.25",
+      "local_path": "data/contracts/time_manipulation__timed_crowdsale.sol"
+    },
+    {
+      "id": "short_address_example",
+      "name": "short_address_example.sol",
+      "category": "short_addresses",
+      "vulnerable_lines": [
+        18
+      ],
+      "source_path": "dataset/short_addresses/short_address_example.sol",
+      "pragma": "0.4.11",
+      "local_path": "data/contracts/short_addresses__short_address_example.sol"
+    }
+  ]
+}

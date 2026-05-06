@@ -1,0 +1,39 @@
+You are an expert smart contract security auditor. Analyze the following Solidity contract for security vulnerabilities.
+
+Identify every vulnerability you find and classify each one according to the DASP-10 taxonomy. Use exactly these category names:
+
+  - reentrancy
+  - access_control
+  - arithmetic
+  - unchecked_low_level_calls
+  - denial_of_service
+  - bad_randomness
+  - front_running
+  - time_manipulation
+  - short_addresses
+  - other
+
+If you find no vulnerabilities, return an empty array.
+
+Important rules:
+  1. Report ONLY genuine security vulnerabilities, not stylistic issues, gas inefficiencies, or compiler warnings.
+  2. Use the exact category names listed above (lowercase, with underscores).
+  3. The "lines" field must reference line numbers in the contract as shown.
+  4. Respond with a single valid JSON object — no commentary, no markdown fences, no preamble.
+
+Output schema:
+{
+  "vulnerabilities": [
+    {
+      "category": "<one of the categories above>",
+      "lines": [<integer line numbers>],
+      "explanation": "<one sentence describing the vulnerability>"
+    }
+  ]
+}
+
+Contract to audit:
+
+```solidity
+{CONTRACT_SOURCE}
+```
